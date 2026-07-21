@@ -1,0 +1,90 @@
+{
+	"name": "Lovemaking: Bed Side Cuddle Mutual Handjob",
+	"modpack": "Moon Lovemaking Compendium",
+	"length": 2.0,
+	"speeds":[
+		{
+			"animation": "MLCBedSideProneMutual",
+			"playbackSpeed": 1.2,
+			"displaySpeed": 1.0
+		},
+		{
+			"animation": "MLCBedSideProneMutual",
+			"playbackSpeed": 1.5,
+			"displaySpeed": 2.0
+		},
+		{
+			"animation": "MLCBedSideProneMutual",
+			"playbackSpeed": 1.8,
+			"displaySpeed": 3.0
+		},
+		{
+			"animation": "MLCBedSideProneMutual",
+			"playbackSpeed": 2.0,
+			"displaySpeed": 4.0
+		}
+	],
+	"navigations":[
+	    {
+			"destination": "MLCGoToBedSideProneMutual2",
+			"description": "{1} rubs the dick against pussy",
+			"icon": "OStim/sexual/thighjob_mf",
+			"border": "b969ed",
+			"priority": 3000
+		},
+		{
+			"destination": "MLCGoToBedSideProneMutualRev",
+			"description": "Return",
+			"icon": "OStim/symbols/return",
+			"priority": -1000
+		}
+	],
+	"tags":[
+	   "spooning"
+	],
+	"actors":[
+		{
+			"intendedSex": "male",
+			"sosBend": 2,
+			"scale": 1.03,
+			"lookUp": -60, 			
+			"tags": [
+				"lyingside"
+			],
+			"feetOnGround": false
+		},
+		{
+			"intendedSex": "female",
+			"scale": 1.0,
+			"lookUp": -80,
+			"lookLeft": -60,
+			"tags": [
+				"lyingside",
+                "facingaway"
+			],
+			"feetOnGround": false
+		}
+	],
+	"actions":[
+	    {
+			"type": "vaginalfingering",
+			"actor": 0,
+			"target": 1
+		},
+		{
+			"type": "holdinghand",
+			"actor": 0,
+			"target": 1
+		},
+		{
+			"type": "holdingthigh",
+			"actor": 1,
+			"target": 0
+		},
+		{
+			"type": "handjob",
+			"actor": 1,
+			"target": 0
+		}
+    ]
+}

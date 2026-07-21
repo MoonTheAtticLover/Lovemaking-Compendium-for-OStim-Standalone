@@ -1,7 +1,7 @@
 		<hkobject name="#0029" class="hkbCharacterStringData" signature="0x655b42bc">
 			<hkparam name="deformableSkinNames" numelements="0"></hkparam>
 			<hkparam name="rigidSkinNames" numelements="0"></hkparam>
-			<hkparam name="animationNames" numelements="2346">
+			<hkparam name="animationNames" numelements="2358">
 				<hkcstring>Animations\1HM_1stP_Run.hkx</hkcstring>
 				<hkcstring>Animations\1hm_1stP_Walk.hkx</hkcstring>
 				<hkcstring>Animations\1HM_AttackForwardSprint.hkx</hkcstring>
@@ -2349,6 +2349,18 @@
 				<hkcstring>Animations\MLC\..\MLC\MLCBedSideCuddle\MLCBedSideCuddleSpooning_1.hkx</hkcstring>
 				<hkcstring>Animations\MLC\..\MLC\MLCBedSideCuddle\MLCBedSideCuddleSpooningAlt_0.hkx</hkcstring>
 				<hkcstring>Animations\MLC\..\MLC\MLCBedSideCuddle\MLCBedSideCuddleSpooningAlt_1.hkx</hkcstring>
+				<hkcstring>Animations\MLC\..\MLC\MLCBedSideCuddle\MLCGoToBedSideProneMutual_0.hkx</hkcstring>
+				<hkcstring>Animations\MLC\..\MLC\MLCBedSideCuddle\MLCGoToBedSideProneMutual_1.hkx</hkcstring>
+				<hkcstring>Animations\MLC\..\MLC\MLCBedSideCuddle\MLCGoToBedSideProneMutualRev_0.hkx</hkcstring>
+				<hkcstring>Animations\MLC\..\MLC\MLCBedSideCuddle\MLCGoToBedSideProneMutualRev_1.hkx</hkcstring>
+				<hkcstring>Animations\MLC\..\MLC\MLCBedSideCuddle\MLCBedSideProneMutual_0.hkx</hkcstring>
+				<hkcstring>Animations\MLC\..\MLC\MLCBedSideCuddle\MLCBedSideProneMutual_1.hkx</hkcstring>
+				<hkcstring>Animations\MLC\..\MLC\MLCBedSideCuddle\MLCGoToBedSideProneMutual2_0.hkx</hkcstring>
+				<hkcstring>Animations\MLC\..\MLC\MLCBedSideCuddle\MLCGoToBedSideProneMutual2_1.hkx</hkcstring>
+				<hkcstring>Animations\MLC\..\MLC\MLCBedSideCuddle\MLCGoToBedSideProneMutual2Rev_0.hkx</hkcstring>
+				<hkcstring>Animations\MLC\..\MLC\MLCBedSideCuddle\MLCGoToBedSideProneMutual2Rev_1.hkx</hkcstring>
+				<hkcstring>Animations\MLC\..\MLC\MLCBedSideCuddle\MLCBedSideProneMutual2_0.hkx</hkcstring>
+				<hkcstring>Animations\MLC\..\MLC\MLCBedSideCuddle\MLCBedSideProneMutual2_1.hkx</hkcstring>
 <!-- CLOSE -->
 			</hkparam>
 			<hkparam name="animationFilenames" numelements="0"></hkparam>

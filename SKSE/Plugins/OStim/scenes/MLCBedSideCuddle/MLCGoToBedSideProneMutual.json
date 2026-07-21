@@ -1,0 +1,43 @@
+{
+	"name": "Lovemaking: Bed Transition to Side Cuddle Mutual Handjob",
+	"modpack": "Moon Lovemaking Compendium",
+	"length": 1.6,
+	"speeds":[
+		{
+			"animation": "MLCGoToBedSideProneMutual"
+		}
+	],
+	"destination": "MLCBedSideProneMutual",
+	"tags":[
+		"transition"
+	],
+	"actors":[
+		{
+			"intendedSex": "male",
+			"sosBend": 1,
+			"scale": 1.03,
+			"lookUp": -50,
+			"tags": [
+				"lyingside"
+			],
+			"feetOnGround": false
+		},
+		{
+			"intendedSex": "female",
+			"scale": 1.0,
+			"lookUp": -10,
+			"lookLeft": -60,
+			"tags": [
+				"lyingside"
+			],
+			"feetOnGround": false
+		}
+	],
+	"actions":[
+	    {
+			"type": "rubbingclitoris",
+			"actor": 0,
+			"target": 1
+		}
+    ]
+}

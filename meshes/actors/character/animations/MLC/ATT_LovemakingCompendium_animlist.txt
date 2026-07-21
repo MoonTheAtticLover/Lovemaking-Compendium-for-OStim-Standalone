@@ -751,3 +751,16 @@ b -Tn MLCBedSideCuddleSpooning_0 ..\MLC\MLCBedSideCuddle\MLCBedSideCuddleSpoonin
 b -Tn MLCBedSideCuddleSpooning_1 ..\MLC\MLCBedSideCuddle\MLCBedSideCuddleSpooning_1.hkx
 b -Tn MLCBedSideCuddleSpooningAlt_0 ..\MLC\MLCBedSideCuddle\MLCBedSideCuddleSpooningAlt_0.hkx
 b -Tn MLCBedSideCuddleSpooningAlt_1 ..\MLC\MLCBedSideCuddle\MLCBedSideCuddleSpooningAlt_1.hkx
+
+b -a,Tn MLCGoToBedSideProneMutual_0 ..\MLC\MLCBedSideCuddle\MLCGoToBedSideProneMutual_0.hkx
+b -a,Tn MLCGoToBedSideProneMutual_1 ..\MLC\MLCBedSideCuddle\MLCGoToBedSideProneMutual_1.hkx
+b -a,Tn MLCGoToBedSideProneMutualRev_0 ..\MLC\MLCBedSideCuddle\MLCGoToBedSideProneMutualRev_0.hkx
+b -a,Tn MLCGoToBedSideProneMutualRev_1 ..\MLC\MLCBedSideCuddle\MLCGoToBedSideProneMutualRev_1.hkx
+b -Tn MLCBedSideProneMutual_0 ..\MLC\MLCBedSideCuddle\MLCBedSideProneMutual_0.hkx
+b -Tn MLCBedSideProneMutual_1 ..\MLC\MLCBedSideCuddle\MLCBedSideProneMutual_1.hkx
+b -a,Tn MLCGoToBedSideProneMutual2_0 ..\MLC\MLCBedSideCuddle\MLCGoToBedSideProneMutual2_0.hkx
+b -a,Tn MLCGoToBedSideProneMutual2_1 ..\MLC\MLCBedSideCuddle\MLCGoToBedSideProneMutual2_1.hkx
+b -a,Tn MLCGoToBedSideProneMutual2Rev_0 ..\MLC\MLCBedSideCuddle\MLCGoToBedSideProneMutual2Rev_0.hkx
+b -a,Tn MLCGoToBedSideProneMutual2Rev_1 ..\MLC\MLCBedSideCuddle\MLCGoToBedSideProneMutual2Rev_1.hkx
+b -Tn MLCBedSideProneMutual2_0 ..\MLC\MLCBedSideCuddle\MLCBedSideProneMutual2_0.hkx
+b -Tn MLCBedSideProneMutual2_1 ..\MLC\MLCBedSideCuddle\MLCBedSideProneMutual2_1.hkx

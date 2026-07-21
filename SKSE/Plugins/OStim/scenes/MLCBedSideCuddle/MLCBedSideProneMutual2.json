@@ -1,0 +1,84 @@
+{
+	"name": "Lovemaking: Bed Side Cuddle Dick Rubbing",
+	"modpack": "Moon Lovemaking Compendium",
+	"length": 2.0,
+	"speeds":[
+		{
+			"animation": "MLCBedSideProneMutual2",
+			"playbackSpeed": 1.2,
+			"displaySpeed": 1.0
+		},
+		{
+			"animation": "MLCBedSideProneMutual2",
+			"playbackSpeed": 1.5,
+			"displaySpeed": 2.0
+		},
+		{
+			"animation": "MLCBedSideProneMutual2",
+			"playbackSpeed": 1.8,
+			"displaySpeed": 3.0
+		},
+		{
+			"animation": "MLCBedSideProneMutual2",
+			"playbackSpeed": 2.0,
+			"displaySpeed": 4.0
+		}
+	],
+	"navigations":[
+		{
+			"destination": "MLCGoToBedSideProneMutual2Rev",
+			"description": "Return",
+			"icon": "OStim/symbols/return",
+			"priority": -1000
+		}
+	],
+	"tags":[
+	    "spooning"
+	],
+	"actors":[
+		{
+			"intendedSex": "male",
+			"sosBend": 2,
+			"scale": 1.03,
+			"lookUp": -60, 			
+			"tags": [
+				"lyingside"
+			],
+			"feetOnGround": false
+		},
+		{
+			"intendedSex": "female",
+			"scale": 1.0,
+			"lookUp": -80,
+			"lookLeft": -60,
+			"tags": [
+				"lyingside",
+                "facingaway"
+			],
+			"feetOnGround": false
+		}
+	],
+	"actions":[
+	    {
+			"type": "handjob",
+			"actor": 1,
+			"target": 0
+		},
+		{
+			"type": "rubbingclitoris",
+			"actor": 0,
+			"target": 1,
+			"performer": 0
+		},
+		{
+			"type": "holdingbody",
+			"actor": 0,
+			"target": 1
+		},
+		{
+			"type": "kissingneck",
+			"actor": 0,
+			"target": 1
+		}
+    ]
+}

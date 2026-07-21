@@ -1909,6 +1909,18 @@
 				<hkcstring>MLCBedSideCuddleSpooning_1</hkcstring>
 				<hkcstring>MLCBedSideCuddleSpooningAlt_0</hkcstring>
 				<hkcstring>MLCBedSideCuddleSpooningAlt_1</hkcstring>
+				<hkcstring>MLCGoToBedSideProneMutual_0</hkcstring>
+				<hkcstring>MLCGoToBedSideProneMutual_1</hkcstring>
+				<hkcstring>MLCGoToBedSideProneMutualRev_0</hkcstring>
+				<hkcstring>MLCGoToBedSideProneMutualRev_1</hkcstring>
+				<hkcstring>MLCBedSideProneMutual_0</hkcstring>
+				<hkcstring>MLCBedSideProneMutual_1</hkcstring>
+				<hkcstring>MLCGoToBedSideProneMutual2_0</hkcstring>
+				<hkcstring>MLCGoToBedSideProneMutual2_1</hkcstring>
+				<hkcstring>MLCGoToBedSideProneMutual2Rev_0</hkcstring>
+				<hkcstring>MLCGoToBedSideProneMutual2Rev_1</hkcstring>
+				<hkcstring>MLCBedSideProneMutual2_0</hkcstring>
+				<hkcstring>MLCBedSideProneMutual2_1</hkcstring>
 <!-- CLOSE -->
 			</hkparam>
 			<hkparam name="attributeNames" numelements="0"></hkparam>

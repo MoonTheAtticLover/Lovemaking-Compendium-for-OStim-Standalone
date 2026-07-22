@@ -32,12 +32,19 @@
             "border": "b969ed",
             "priority": 3000
         },
+		{
+			"destination": "MLCGoToBedSideProneMutual",
+			"description": "Mutual manual pleasure",
+			"icon": "OStim/sexual/handjob_mf",
+			"border": "b969ed",
+			"priority": 3001
+		},
         {
             "destination": "MLCGoToBedSideCuddleSpooning",
             "description": "Spooning sex",
             "icon": "OStim/sexual/sideways_behind_mf",
             "border": "b969ed",
-            "priority": 3001
+            "priority": 3002
         },
         {
             "destination": "MLCGoToBedSideCuddleFingeringRev",

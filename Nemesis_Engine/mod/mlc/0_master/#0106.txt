@@ -1921,6 +1921,24 @@
 				<hkcstring>MLCGoToBedSideProneMutual2Rev_1</hkcstring>
 				<hkcstring>MLCBedSideProneMutual2_0</hkcstring>
 				<hkcstring>MLCBedSideProneMutual2_1</hkcstring>
+				<hkcstring>MLCGoToBedStraddlingIdle_0</hkcstring>
+				<hkcstring>MLCGoToBedStraddlingIdle_1</hkcstring>
+				<hkcstring>MLCGoToBedStraddlingIdleRev_0</hkcstring>
+				<hkcstring>MLCGoToBedStraddlingIdleRev_1</hkcstring>
+				<hkcstring>MLCBedStraddlingIdle_0</hkcstring>
+				<hkcstring>MLCBedStraddlingIdle_1</hkcstring>
+				<hkcstring>MLCGoToBedStraddlingGrinding_0</hkcstring>
+				<hkcstring>MLCGoToBedStraddlingGrinding_1</hkcstring>
+				<hkcstring>MLCGoToBedStraddlingGrindingRev_0</hkcstring>
+				<hkcstring>MLCGoToBedStraddlingGrindingRev_1</hkcstring>
+				<hkcstring>MLCBedStraddlingGrinding_0</hkcstring>
+				<hkcstring>MLCBedStraddlingGrinding_1</hkcstring>
+				<hkcstring>MLCGoToBedStraddlingGrinding2_0</hkcstring>
+				<hkcstring>MLCGoToBedStraddlingGrinding2_1</hkcstring>
+				<hkcstring>MLCGoToBedStraddlingGrinding2Rev_0</hkcstring>
+				<hkcstring>MLCGoToBedStraddlingGrinding2Rev_1</hkcstring>
+				<hkcstring>MLCBedStraddlingGrinding2_0</hkcstring>
+				<hkcstring>MLCBedStraddlingGrinding2_1</hkcstring>
 <!-- CLOSE -->
 			</hkparam>
 			<hkparam name="attributeNames" numelements="0"></hkparam>

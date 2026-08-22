@@ -1,0 +1,91 @@
+{
+	"name": "Lovemaking: Bed Straddle Idle",
+	"modpack": "Lovemaking Compendium",
+	"length": 2.0,
+	"speeds":[
+		{
+			"animation": "MLCBedStraddlingIdle",
+			"playbackSpeed": 1.0,
+			"displaySpeed": 1.0
+		},
+		{
+			"animation": "MLCBedStraddlingIdle",
+			"playbackSpeed": 1.2,
+			"displaySpeed": 2.0
+		},
+		{
+			"animation": "MLCBedStraddlingIdle",
+			"playbackSpeed": 1.35,
+			"displaySpeed": 3.0
+		},
+		{
+			"animation": "MLCBedStraddlingIdle",
+			"playbackSpeed": 1.5,
+			"displaySpeed": 4.0
+		}
+	],
+	"navigations":[
+	    {
+			"origin": "OStim2PBothLyingMF",
+	        "description": "{1} straddles {0}",
+	        "icon": "OStim/sexual/cowgirl_mf",
+	        "border": "5dade2",
+			"priority": 2992
+		},
+		{
+			"destination": "MLCGoToBedStraddlingGrinding",
+			"description": "{1} caresses and rubs against the dick",
+			"icon": "OStim/sexual/grindingpenis_mf",
+			"border": "b969ed",
+			"priority": 3000
+		},
+		{
+			"destination": "OStim2PBothLyingMF",
+			"description": "Return",
+			"icon": "OStim/symbols/return",
+			"priority": -1000
+		}
+	],
+	"tags":[
+	    "idle"
+	],
+	"actors":[
+		{
+			"intendedSex": "male",
+			"sosBend": 1,
+			"scale": 1.03,
+			"lookUp": -70, 			
+			"tags": [
+				"lyingback"
+			],
+			"feetOnGround": false
+		},
+		{
+			"intendedSex": "female",
+			"scale": 1.0,
+			"lookUp": -80,
+			"lookLeft": 10,
+			"tags": [
+				"kneeling"
+			],
+			"feetOnGround": false
+		}
+	],
+	"actions":[
+	    {
+			"type": "holdingthigh",
+			"actor": 0,
+			"target": 1
+		},
+		{
+			"type": "holdinghand",
+			"actor": 0,
+			"target": 1
+		},
+		{
+			"type": "holdingthigh",
+			"actor": 1,
+			"target": 0
+		}
+    ]
+}

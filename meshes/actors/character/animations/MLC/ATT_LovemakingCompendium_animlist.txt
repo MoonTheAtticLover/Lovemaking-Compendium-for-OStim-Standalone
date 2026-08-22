@@ -764,3 +764,22 @@ b -a,Tn MLCGoToBedSideProneMutual2Rev_0 ..\MLC\MLCBedSideCuddle\MLCGoToBedSidePr
 b -a,Tn MLCGoToBedSideProneMutual2Rev_1 ..\MLC\MLCBedSideCuddle\MLCGoToBedSideProneMutual2Rev_1.hkx
 b -Tn MLCBedSideProneMutual2_0 ..\MLC\MLCBedSideCuddle\MLCBedSideProneMutual2_0.hkx
 b -Tn MLCBedSideProneMutual2_1 ..\MLC\MLCBedSideCuddle\MLCBedSideProneMutual2_1.hkx
+
+b -a,Tn MLCGoToBedStraddlingIdle_0 ..\MLC\MLCBedStraddling\MLCGoToBedStraddlingIdle_0.hkx
+b -a,Tn MLCGoToBedStraddlingIdle_1 ..\MLC\MLCBedStraddling\MLCGoToBedStraddlingIdle_1.hkx
+b -a,Tn MLCGoToBedStraddlingIdleRev_0 ..\MLC\MLCBedStraddling\MLCGoToBedStraddlingIdleRev_0.hkx
+b -a,Tn MLCGoToBedStraddlingIdleRev_1 ..\MLC\MLCBedStraddling\MLCGoToBedStraddlingIdleRev_1.hkx
+b -Tn MLCBedStraddlingIdle_0 ..\MLC\MLCBedStraddling\MLCBedStraddlingIdle_0.hkx
+b -Tn MLCBedStraddlingIdle_1 ..\MLC\MLCBedStraddling\MLCBedStraddlingIdle_1.hkx
+b -a,Tn MLCGoToBedStraddlingGrinding_0 ..\MLC\MLCBedStraddling\MLCGoToBedStraddlingGrinding_0.hkx
+b -a,Tn MLCGoToBedStraddlingGrinding_1 ..\MLC\MLCBedStraddling\MLCGoToBedStraddlingGrinding_1.hkx
+b -a,Tn MLCGoToBedStraddlingGrindingRev_0 ..\MLC\MLCBedStraddling\MLCGoToBedStraddlingGrindingRev_0.hkx
+b -a,Tn MLCGoToBedStraddlingGrindingRev_1 ..\MLC\MLCBedStraddling\MLCGoToBedStraddlingGrindingRev_1.hkx
+b -Tn MLCBedStraddlingGrinding_0 ..\MLC\MLCBedStraddling\MLCBedStraddlingGrinding_0.hkx
+b -Tn MLCBedStraddlingGrinding_1 ..\MLC\MLCBedStraddling\MLCBedStraddlingGrinding_1.hkx
+b -a,Tn MLCGoToBedStraddlingGrinding2_0 ..\MLC\MLCBedStraddling\MLCGoToBedStraddlingGrinding2_0.hkx
+b -a,Tn MLCGoToBedStraddlingGrinding2_1 ..\MLC\MLCBedStraddling\MLCGoToBedStraddlingGrinding2_1.hkx
+b -a,Tn MLCGoToBedStraddlingGrinding2Rev_0 ..\MLC\MLCBedStraddling\MLCGoToBedStraddlingGrinding2Rev_0.hkx
+b -a,Tn MLCGoToBedStraddlingGrinding2Rev_1 ..\MLC\MLCBedStraddling\MLCGoToBedStraddlingGrinding2Rev_1.hkx
+b -Tn MLCBedStraddlingGrinding2_0 ..\MLC\MLCBedStraddling\MLCBedStraddlingGrinding2_0.hkx
+b -Tn MLCBedStraddlingGrinding2_1 ..\MLC\MLCBedStraddling\MLCBedStraddlingGrinding2_1.hkx

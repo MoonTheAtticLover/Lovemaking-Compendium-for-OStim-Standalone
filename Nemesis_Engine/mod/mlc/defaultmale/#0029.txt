@@ -1,7 +1,7 @@
 		<hkobject name="#0029" class="hkbCharacterStringData" signature="0x655b42bc">
 			<hkparam name="deformableSkinNames" numelements="0"></hkparam>
 			<hkparam name="rigidSkinNames" numelements="0"></hkparam>
-			<hkparam name="animationNames" numelements="2358">
+			<hkparam name="animationNames" numelements="2376">
 				<hkcstring>Animations\1HM_1stP_Run.hkx</hkcstring>
 				<hkcstring>Animations\1hm_1stP_Walk.hkx</hkcstring>
 				<hkcstring>Animations\1HM_AttackForwardSprint.hkx</hkcstring>
@@ -2361,6 +2361,24 @@
 				<hkcstring>Animations\MLC\..\MLC\MLCBedSideCuddle\MLCGoToBedSideProneMutual2Rev_1.hkx</hkcstring>
 				<hkcstring>Animations\MLC\..\MLC\MLCBedSideCuddle\MLCBedSideProneMutual2_0.hkx</hkcstring>
 				<hkcstring>Animations\MLC\..\MLC\MLCBedSideCuddle\MLCBedSideProneMutual2_1.hkx</hkcstring>
+				<hkcstring>Animations\MLC\..\MLC\MLCBedStraddling\MLCGoToBedStraddlingIdle_0.hkx</hkcstring>
+				<hkcstring>Animations\MLC\..\MLC\MLCBedStraddling\MLCGoToBedStraddlingIdle_1.hkx</hkcstring>
+				<hkcstring>Animations\MLC\..\MLC\MLCBedStraddling\MLCGoToBedStraddlingIdleRev_0.hkx</hkcstring>
+				<hkcstring>Animations\MLC\..\MLC\MLCBedStraddling\MLCGoToBedStraddlingIdleRev_1.hkx</hkcstring>
+				<hkcstring>Animations\MLC\..\MLC\MLCBedStraddling\MLCBedStraddlingIdle_0.hkx</hkcstring>
+				<hkcstring>Animations\MLC\..\MLC\MLCBedStraddling\MLCBedStraddlingIdle_1.hkx</hkcstring>
+				<hkcstring>Animations\MLC\..\MLC\MLCBedStraddling\MLCGoToBedStraddlingGrinding_0.hkx</hkcstring>
+				<hkcstring>Animations\MLC\..\MLC\MLCBedStraddling\MLCGoToBedStraddlingGrinding_1.hkx</hkcstring>
+				<hkcstring>Animations\MLC\..\MLC\MLCBedStraddling\MLCGoToBedStraddlingGrindingRev_0.hkx</hkcstring>
+				<hkcstring>Animations\MLC\..\MLC\MLCBedStraddling\MLCGoToBedStraddlingGrindingRev_1.hkx</hkcstring>
+				<hkcstring>Animations\MLC\..\MLC\MLCBedStraddling\MLCBedStraddlingGrinding_0.hkx</hkcstring>
+				<hkcstring>Animations\MLC\..\MLC\MLCBedStraddling\MLCBedStraddlingGrinding_1.hkx</hkcstring>
+				<hkcstring>Animations\MLC\..\MLC\MLCBedStraddling\MLCGoToBedStraddlingGrinding2_0.hkx</hkcstring>
+				<hkcstring>Animations\MLC\..\MLC\MLCBedStraddling\MLCGoToBedStraddlingGrinding2_1.hkx</hkcstring>
+				<hkcstring>Animations\MLC\..\MLC\MLCBedStraddling\MLCGoToBedStraddlingGrinding2Rev_0.hkx</hkcstring>
+				<hkcstring>Animations\MLC\..\MLC\MLCBedStraddling\MLCGoToBedStraddlingGrinding2Rev_1.hkx</hkcstring>
+				<hkcstring>Animations\MLC\..\MLC\MLCBedStraddling\MLCBedStraddlingGrinding2_0.hkx</hkcstring>
+				<hkcstring>Animations\MLC\..\MLC\MLCBedStraddling\MLCBedStraddlingGrinding2_1.hkx</hkcstring>
 <!-- CLOSE -->
 			</hkparam>
 			<hkparam name="animationFilenames" numelements="0"></hkparam>
